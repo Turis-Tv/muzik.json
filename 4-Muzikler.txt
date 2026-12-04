@@ -5,6 +5,9 @@
 
 {"name": "VOSTOK TV", "url": "http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8", "logo": "...", "category": " ", "subCategory": " ", "openWith": "vlc"},
 
+{"name": "Arebeskkkk", "url": "https://yayin.santraltr.com/hls/arabeskyeni.m3u8", "logo": "...", "category": " ", "subCategory": " ", "openWith": "vlc"},
+
+
 {"name": "Damar TV", "url": "https://livetv.work/fireplayer/video/fa2431bf9d65058fe34e9713e32d60e6", "logo": "...", "category": " ", "subCategory": " ", "openWith": "vlc"},
 
 
