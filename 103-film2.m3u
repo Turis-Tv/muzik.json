@@ -82,7 +82,10 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Cnn" tvg-name="Sözcü tv" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Cnn
+
+#EXTINF:-1 tvg-id="Cnn1" tvg-name="Cnn1" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Cnn1
+https://www.youtube.com/watch?v=6N8_r2uwLEc
+#EXTINF:-1 tvg-id="Cnn" tvg-name="Cnn" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Cnn
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 tvg-id="Sözcütv" tvg-name="Sözcü tv" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sozcutv.png",Sözcü tv
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/sozcutv/index.m3u8
