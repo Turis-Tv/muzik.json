@@ -35,6 +35,9 @@ https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTAvaz" tvg-name="TRT Avaz" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtavaz.png",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+
+
+
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="Belgesel" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Dmax
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/dmax/index.m3u8
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" group-title="Belgesel" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tlc.png",TLC
@@ -59,6 +62,9 @@ https://sharelink.anonimltc.workers.dev/g/s2rl5g.m3u8
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/natgeo/index.m3u8
 #EXTINF:-1 tvg-id="Natgeowild" tvg-name="Natgeowild" group-title="Belgesel" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/natgeowild.png",Natgeowild
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/natgeowild/index.m3u8
+
+
+
 #EXTINF:-1 tvg-id="Minikacocuk" tvg-name="Minikacocuk" group-title="Çocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/minikacocuk.png",Minikacocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="Minikago" tvg-name="Minikago" group-title="Çocuk" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/minikago.png",Minikago
@@ -96,6 +102,8 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8
 https://tv.ensonhaber.com/tv100/tv100_360p.m3u8
 #EXTINF:-1 tvg-id="TV24" tvg-name="TV24" group-title="Haber" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/24tv.png",TV24
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+
+
 #EXTINF:-1 tvg-id="Moviesmartturk" tvg-name="Moviesmart Turk" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/moviesmartturk.png",Moviesmart turk
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/mvturk/index.m3u8
 #EXTINF:-1 tvg-id="Sinemaaile2" tvg-name="Sinemaaile2" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/sinemaaile2.png",Sinemaaile2
@@ -132,7 +140,9 @@ https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box1/index.m3
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box2/index.m3u8
 #EXTINF:-1 tvg-id="Boxoffice3" tvg-name="Boxoffice 3" group-title="Sinema" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinbox_office3.png",Boxoffice 3
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/box3/index.m3u8
-#EXTINF:-1 tvg-id="trtmuzik" tvg-name="Nr1" group-title="trtmuzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",TRT Müzik
+
+
+#EXTINF:-1 tvg-id="trtmuzik" tvg-name="Nr1" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trtmuzik.png",TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Nr1turk" tvg-name="Nr1turk" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/nr1turk.png",Nr1turk
 https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
@@ -142,6 +152,9 @@ https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playist.m3u8
 https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Dreamturk" tvg-name="Dreamturk" group-title="Müzik" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dreamtvturk.png",Dreamturk
 https://tatatam.trt1sultanfatihss.workers.dev/https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+
+
+
 #EXTINF:-1 tvg-id="Beinsports1" tvg-name="Beinsports 1" group-title="Spor" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinsports1.png",Beinsports 1
 https://zeus7779284.cfd/b1/index.txt
 #EXTINF:-1 tvg-id="Beinsports2" tvg-name="Beinsports 2" group-title="Spor" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/beinsports2.png",Beinsports 2
