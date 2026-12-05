@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 1
 https://cdn.codenet.work/streamgo/stremgo123/4904.m3u8
-#EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 1
-http://cdn.codenet.work/streamgo/stremgo123/4904.m3u8
+#EXTINF:-1 tvg-id="Trt1" tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/trt1.png",TRT 4K
+http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49172
 #EXTINF:-1 tvg-id="Atv" tvg-name="ATV" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/atv.png",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-id="KanalD" tvg-name="Kanal D" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/kanald.png",Kanal D 
