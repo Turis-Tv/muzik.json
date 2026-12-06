@@ -7,6 +7,9 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49172
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-id="KanalD" tvg-name="Kanal D" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/kanald.png",Kanal D 
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald.m3u8
+#EXTINF:-1 tvg-id="Euro D" tvg-name="Euro D" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/kanald.png",Euro D 
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+
 #EXTINF:-1 tvg-id="StarTV" tvg-name="Star TV" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/startv.png",Star TV
 https://tatatam.trt1sultanfatihss.workers.dev/https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=startv_web&ce=3
 #EXTINF:-1 tvg-id="ShowTV" tvg-name="Show TV" group-title="Ulusal" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/showtv.png",Show TV
@@ -46,7 +49,8 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49214
 
 #EXTINF:-1 tvg-id="Dost Tv" tvg-name="Dost Tv" group-title="Dini" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Dost Tv
 https://dost.stream.emsal.im/tv/live.m3u8
-
+#EXTINF:-1 tvg-id="Meltem Tv" tvg-name="Meltem Tv" group-title="Dini" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Meltem Tv
+https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 
 
 
