@@ -44,6 +44,13 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49214
 
 
 
+#EXTINF:-1 tvg-id="Dost Tv" tvg-name="Dost Tv" group-title="Dini" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Dost Tv
+https://dost.stream.emsal.im/tv/live.m3u8
+
+
+
+
+
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" group-title="Belgesel" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/dmax.png",Dmax
 https://saraydorf.de/cors/code_proxy.php?url=http://65.108.239.207/dmax/index.m3u8
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" group-title="Belgesel" tvg-logo="https://saraydorf.de/tv/turk-tv1/image/tlc.png",TLC
