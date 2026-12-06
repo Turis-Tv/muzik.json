@@ -165,6 +165,7 @@
 
 { "name": "Arabesk","url": "https://canli.arabeskinmerkezi.com/9180/stream","logo": "...","category":"ulusal","subCategory": "Radyo","openWith": "km"},
 
+{"name":"Arabesk Fm","logo":"","category":"ulusal","subCategory":"Radyo","url":"https://hdyayin.damarturkfm.com.tr:9700/u003C/strong/u003E/u003C/a/u003E/u003C/h3/u003E/u003Cp/u003E/u003C/p/u003E/u003Cp/u003EBu"},
 
 {"name":"Arabesk Fm","logo":"","category":"ulusal","subCategory":"Radyo","url":"http://yrtds0911.xyz:8080/dlk1926/dlk.1926/194692"},
 
